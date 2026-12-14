@@ -1,14 +1,2 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>안성맞춤 RAS교육 의견조사</title><style>body{font:1rem/1.7 system-ui,sans-serif;background:#f1f6f3;color:#17322b;max-width:40rem;margin:12vh auto;padding:0 1.5rem}a{display:inline-block;color:white;background:#12614f;border-radius:.55rem;padding:.55rem 1rem}</style></head><body><main><h1>안성맞춤 RAS교육 의견조사</h1><p id="status" role="status">학교별 공식 안내 링크로 접속해 주세요.</p><a id="open" hidden>설문 열기</a><noscript>학교별 설문을 열려면 브라우저에서 JavaScript를 활성화해 주세요.</noscript></main><script>
-const surveyUrl = 'https://script.google.com/macros/s/AKfycby7cwds9fAJ2So8qMsUC4_rALsAeZHcxlN6ofyTqunjLSP6RrAtXR5aH5lZp1uJscDd/exec';
-const token = new URL(location.href).searchParams.get('t') || '';
-if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token)) {
-  const target = new URL(surveyUrl);
-  target.searchParams.set('t', token);
-  const link = document.getElementById('open');
-  link.href = target.href;
-  link.hidden = false;
-  document.getElementById('status').textContent = '학교별 설문을 열고 있습니다. 자동으로 이동하지 않으면 아래 버튼을 눌러 주세요.';
-  location.replace(target.href);
-}
-</script></body></html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>안성맞춤 RAS교육 의견조사</title><meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycby7cwds9fAJ2So8qMsUC4_rALsAeZHcxlN6ofyTqunjLSP6RrAtXR5aH5lZp1uJscDd/exec"></head><body><main><h1>안성맞춤 RAS교육 의견조사</h1><p>자동으로 이동하지 않으면 <a href="https://script.google.com/macros/s/AKfycby7cwds9fAJ2So8qMsUC4_rALsAeZHcxlN6ofyTqunjLSP6RrAtXR5aH5lZp1uJscDd/exec">설문 열기</a>를 눌러 주세요.</p></main></body></html>
